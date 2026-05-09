@@ -1,0 +1,8 @@
+# --- Dependencias de la Aplicación ---
+duckdb          # Motor de base de datos OLAP
+requests        # Cliente HTTP para las APIs de exchanges
+
+# --- Dependencias de Desarrollo y Tests ---
+pytest          # Framework de pruebas
+freezegun       # Simulación de fechas y tiempos en tests
+pytest-mock     # Wrapper de mock para integración nativa con pytest
